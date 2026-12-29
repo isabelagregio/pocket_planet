@@ -1,0 +1,32 @@
+{
+  "name": "pocket-planet",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "check": "tsc --noEmit",
+    "test": "node --import tsx tests/world.test.ts",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "5.2.8",
+    "@fontsource-variable/outfit": "5.2.8",
+    "lucide-react": "0.468.0",
+    "papaparse": "5.5.3",
+    "pdfjs-dist": "5.6.205",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "three": "0.183.2"
+  },
+  "devDependencies": {
+    "@types/papaparse": "5.3.16",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@types/three": "0.183.1",
+    "tsx": "4.21.0",
+    "typescript": "5.9.3",
+    "vite": "6.4.6"
+  }
+}
